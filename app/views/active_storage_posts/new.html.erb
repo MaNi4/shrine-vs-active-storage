@@ -1,0 +1,5 @@
+<%= form_with model: @post do |f| %>
+  <%= f.text_field :title %>
+  <%= f.file_field :document %>
+  <%= f.submit %>
+<% end %>

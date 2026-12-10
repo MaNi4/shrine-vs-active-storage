@@ -1,0 +1,6 @@
+<%= form_with model: @post do |f| %>
+  <%= f.text_field :title %>
+  <%= f.hidden_field :document, value: @post.cached_document_data, id: nil %>
+  <%= f.file_field :document %>
+  <%= f.submit %>
+<% end %>

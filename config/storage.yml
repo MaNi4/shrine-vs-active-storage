@@ -1,0 +1,7 @@
+test:
+  service: Disk
+  root: <%= Rails.root.join("tmp/storage/active_storage") %>
+
+private:
+  service: Disk
+  root: <%= Rails.root.join("tmp/storage/active_storage_private") %>
